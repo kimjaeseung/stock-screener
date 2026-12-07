@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 10:01 UTC",
+  "updated_at": "2026-12-07 11:08 UTC",
   "market_summary": {
     "sp500": {
       "index": 728.08,
@@ -10,12 +10,12 @@
       "change_pct": 1.14
     },
     "kospi": {
-      "index": 5241.55,
-      "change_pct": 3.59
+      "index": 5223.94,
+      "change_pct": 4.09
     },
     "kosdaq": {
-      "index": 711.39,
-      "change_pct": 10.42
+      "index": 707.27,
+      "change_pct": 10.69
     }
   },
   "screening_results": {
@@ -27,7 +27,7 @@
         "sector": "바이오",
         "price": 194300.0,
         "change_pct": -4.0,
-        "score": 41,
+        "score": 39,
         "score_breakdown": {
           "trend": 3,
           "golden_cross": 10,
@@ -46,8 +46,8 @@
         ],
         "technicals": {
           "rsi_14": 45.3,
-          "macd": 3018.1774,
-          "macd_signal": 3710.1709,
+          "macd": 3018.1775,
+          "macd_signal": 3710.171,
           "adx": 17.8,
           "volume_ratio": 0.84,
           "bb_position": 0.26
@@ -132,7 +132,7 @@
         "technicals": {
           "rsi_14": 36.3,
           "macd": -8113.7135,
-          "macd_signal": -9598.9442,
+          "macd_signal": -9598.9443,
           "adx": 44.6,
           "volume_ratio": 0.84,
           "bb_position": 0.32
@@ -216,8 +216,8 @@
         ],
         "technicals": {
           "rsi_14": 37.9,
-          "macd": -347.1785,
-          "macd_signal": -169.7054,
+          "macd": -347.1786,
+          "macd_signal": -169.7055,
           "adx": 26.8,
           "volume_ratio": 1.6,
           "bb_position": 0.06
@@ -300,7 +300,7 @@
         ],
         "technicals": {
           "rsi_14": 39.6,
-          "macd": -783.0544,
+          "macd": -783.0545,
           "macd_signal": -894.77,
           "adx": 18.0,
           "volume_ratio": 1.01,
@@ -643,7 +643,7 @@
         "technicals": {
           "rsi_14": 42.0,
           "macd": -2502.7941,
-          "macd_signal": -3249.8401,
+          "macd_signal": -3249.8402,
           "adx": 26.8,
           "volume_ratio": 1.17,
           "bb_position": 0.43
@@ -812,8 +812,8 @@
         ],
         "technicals": {
           "rsi_14": 42.8,
-          "macd": -26895.3711,
-          "macd_signal": -20030.0049,
+          "macd": -26895.3708,
+          "macd_signal": -20030.0043,
           "adx": 25.8,
           "volume_ratio": 1.05,
           "bb_position": 0.28
